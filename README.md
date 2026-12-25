@@ -32,3 +32,18 @@ To strengthen my programming fundamentals, develop meaningful projects and grow 
 ---
 
 ⭐ Thanks for visiting my profile!
+### 🔐 Hybrid Encryption System
+
+A collaborative Semester 3 project based on Circular Queue and encryption concepts.
+
+*Role:* Team Leader & Technical Integration Contributor
+
+*My Contributions:*
+- Integrated the Circular Queue and cipher engine into main.cpp.
+- Contributed to final project integration.
+- Coordinated team activities and documentation.
+- Helped prepare the project presentation.
+
+*Technologies:* C++, Data Structures, Circular Queue
+
+[View Team Repository](https://github.com/priyanka12324/Hybrid-Encryption-System)
