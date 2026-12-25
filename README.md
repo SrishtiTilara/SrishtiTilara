@@ -14,9 +14,9 @@ I'm a computer science student interested in software development, problem-solvi
 
 🛠️ Technical Skills
 
-- Programming Languages: C, C++, Python, Java
-- Core Concepts: Data Structures and Algorithms, Object-Oriented Programming
-- Tools: Git, GitHub, VS Code
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,git,github,vscode" />
+</p>
 
 📚 Currently Learning
 
